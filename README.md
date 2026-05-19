@@ -41,10 +41,10 @@ python scripts/build_report.py
 Neu muon chen GitHub URL that vao PDF, chay:
 
 ```bash
-set GITHUB_URL=https://github.com/<username>/<repository>
+set GITHUB_URL=https://github.com/Quyenpx/IBM-Final-Project
 python scripts/build_report.py
 ```
 
-## Ghi chu nop bai
+## GitHub URL
 
-Truoc khi nop, can thay `https://github.com/<username>/<repository>` bang URL GitHub that trong PDF neu chua cap nhat bien moi truong `GITHUB_URL`.
+https://github.com/Quyenpx/IBM-Final-Project

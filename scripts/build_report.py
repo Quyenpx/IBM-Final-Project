@@ -31,7 +31,7 @@ ASSET_DIR = ROOT / "report_assets"
 ASSET_DIR.mkdir(exist_ok=True)
 
 GITHUB_URL = os.environ.get(
-    "GITHUB_URL", "https://github.com/<username>/<repository>"
+    "GITHUB_URL", "https://github.com/Quyenpx/IBM-Final-Project"
 )
 
 URL_PART2 = (
