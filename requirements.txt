@@ -1,0 +1,16 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+sqlalchemy
+ipython-sql
+prettytable
+beautifulsoup4
+requests
+folium
+wget
+dash
+plotly
+reportlab
+nbformat
